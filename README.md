@@ -17,7 +17,7 @@ This is my personal portfolio website showcasing my projects, skills, and experi
 Just open the file in your browser.
 
 ## 🌐 Live Demo
-(Add link here if deployed)
+https://portfolio-website-nine-rho-83.vercel.app/
 
 ---
 Created by Lucky Kumar
